@@ -86,7 +86,7 @@ Helium智能网卡采用高性能DPU架构设计，提供全开放的软件开�
 
 
 # 快速使用
-- [用户手册](Doc/User%20Manual/Helium%20DPU%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf)
+- [用户手册](https://github.com/asterfusion/Helium_DPU/blob/main/Doc/User%20Manual/Helium%20DPU%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf)
 
 # 如何贡献
 Asterfusion欢迎客户、开发者和研究人员以各种方式参与贡献，包括但不限于：
